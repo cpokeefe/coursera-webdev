@@ -1,0 +1,50 @@
+/* h1 {
+    font: 1em sans-serif;
+} */
+
+#header-nav {
+    background-color: lightgreen;
+    border: 2px solid green;
+}
+
+.navbar-header {
+    padding: 10px;
+}
+
+.navbar-brand > h1 {
+    margin: -10px;
+}
+
+@media (max-width: 767px) {
+    #collapsable-nav {
+        background-color: rgb(120, 172, 120);
+        border: none;
+    }
+}
+
+#nav-list {
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+li:first-child {
+  border-top: 2px solid green;
+}
+
+li {
+  text-align: center;
+  border-bottom: 2px solid green;
+}
+
+li:last-child {
+  border-bottom: none;
+}
+
+#content {
+    margin: 30px;
+    background-color: rgb(73, 184, 73);
+}
+
+#content .row > div {
+  min-height: 1000px;
+}
